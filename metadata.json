@@ -1,0 +1,6 @@
+{
+  "name": "APEX FITNESS",
+  "description": "Premium, cinematic, fully immersive gym website for forging your legacy with state-of-the-art programs and world-class trainers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
